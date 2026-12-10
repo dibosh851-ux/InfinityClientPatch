@@ -1,6 +1,6 @@
 {
-    "version":  "patch-2026.12.10.0319",
-    "generatedAt":  "2026-12-10T03:19:19",
+    "version":  "patch-2026.12.10.1401",
+    "generatedAt":  "2026-12-10T14:01:24",
     "root":  "files",
     "files":  [
                   {
@@ -1146,8 +1146,8 @@
                   },
                   {
                       "path":  "system-en/e/EtcItemgrp.dat",
-                      "size":  188208,
-                      "sha256":  "6cc05144cca122bfa3d9483a23c2fd123a7d0fdecd8de95397f21b18b6ffbaa7",
+                      "size":  188336,
+                      "sha256":  "84b09e33584a7499f54e31854cdebf406f4450ef0583f10199a345a2139ec63b",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-en/e/EtcItemgrp.dat"
                   },
                   {
@@ -1524,8 +1524,8 @@
                   },
                   {
                       "path":  "system-en/e/ItemName-e.dat",
-                      "size":  1403184,
-                      "sha256":  "ef8f1dae1296684785c1bfd6bb006825bd3f7d0bba09d7ac6ad126d954b76e2a",
+                      "size":  1403440,
+                      "sha256":  "8296e76aed705a1c53c9d0918329056779c0808f4561260450e3ece64ad2a0bd",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-en/e/ItemName-e.dat"
                   },
                   {
@@ -1567,7 +1567,7 @@
                   {
                       "path":  "system-en/e/L2GameDataName.dat",
                       "size":  752944,
-                      "sha256":  "3dd25b5b6fa46443bd4adf55392880380dfd78849faa5dd2c7b584d07489a50b",
+                      "sha256":  "91ecbc6d686b78fc7e587b0f589ce746043e6ae1173e0ef3ea0a08ed1203b32f",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-en/e/L2GameDataName.dat"
                   },
                   {
@@ -1651,7 +1651,7 @@
                   {
                       "path":  "system-en/e/LCoinShopProduct-e.dat",
                       "size":  1456,
-                      "sha256":  "15350d15580eb7a91669a7523150d97f93c720cc8a59588a056267c5e1e3c530",
+                      "sha256":  "8a1c6b0ccb6856d0269bc5e198dbe0ef1ee8cd3a19554f1a6b7f70fe23958c70",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-en/e/LCoinShopProduct-e.dat"
                   },
                   {
@@ -3151,8 +3151,8 @@
                   },
                   {
                       "path":  "system-en/infinity/inf.utx",
-                      "size":  38821097,
-                      "sha256":  "e2ed6a71fce4b512e9f777685d90ee0dbc0968d0de0deed5442e7140a091003a",
+                      "size":  38821181,
+                      "sha256":  "4bfa742c1dde9ca891a62931f5be7c6b0ad07b3d23def6502a2661af8b4262d7",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-en/infinity/inf.utx"
                   },
                   {
@@ -3236,7 +3236,7 @@
                   {
                       "path":  "system-en/Interface.xdat",
                       "size":  7479067,
-                      "sha256":  "280ff45171406f090e7eab55e5b0b7f1a4d65a5add5e2253d896954722149e79",
+                      "sha256":  "0ec4d8afa737dde4de1f493c9f5fc7c8c8dad212a6286d9737f2713174bca250",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-en/Interface.xdat"
                   },
                   {
@@ -4447,8 +4447,8 @@
                   },
                   {
                       "path":  "system-ru/InfinityLobbyVitalityTrace.ini",
-                      "size":  324,
-                      "sha256":  "6964fcb66406834a35c29d4e428e9333641a9598b9b7f98e6da722c79b2e30ec",
+                      "size":  326,
+                      "sha256":  "7a498791405ccfa88a98d01ed95f209cd26ca1eabac068d5cd01448a6ff7d004",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/InfinityLobbyVitalityTrace.ini"
                   },
                   {
@@ -4496,7 +4496,7 @@
                   {
                       "path":  "system-ru/Interface.xdat",
                       "size":  7479067,
-                      "sha256":  "280ff45171406f090e7eab55e5b0b7f1a4d65a5add5e2253d896954722149e79",
+                      "sha256":  "0ec4d8afa737dde4de1f493c9f5fc7c8c8dad212a6286d9737f2713174bca250",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/Interface.xdat"
                   },
                   {
@@ -5859,7 +5859,7 @@
                   {
                       "path":  "system-ru/ru/EtcItemgrp.dat",
                       "size":  188336,
-                      "sha256":  "5965bb4f68af3367d867a464222bbe844ace16a4443a935210f48d4cd5107cea",
+                      "sha256":  "5ca64238f3ce63d408c4132445a9ae7290cce4fd57428ea951e792a76e1a0e1a",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/ru/EtcItemgrp.dat"
                   },
                   {
@@ -6236,8 +6236,8 @@
                   },
                   {
                       "path":  "system-ru/ru/ItemName-ru.dat",
-                      "size":  1609008,
-                      "sha256":  "1e3efddfc2f81d522c5776068b0075cf2ded14672874377b891cfa56d0ab5aa3",
+                      "size":  1609264,
+                      "sha256":  "a6cdf269ea3a42926a7729f194796c7c154a9759c526c807c496fdfe887b1819",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/ru/ItemName-ru.dat"
                   },
                   {
@@ -6279,7 +6279,7 @@
                   {
                       "path":  "system-ru/ru/L2GameDataName.dat",
                       "size":  965680,
-                      "sha256":  "5e14cc15d03083068e3b93ec68fe9117e212fb1a7afccaf09eb8aa258176e8da",
+                      "sha256":  "266343998b7819f2d9060d644b03fb511095deebf4ce7f01c9e57e5b8b5416bc",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/ru/L2GameDataName.dat"
                   },
                   {
@@ -6362,8 +6362,8 @@
                   },
                   {
                       "path":  "system-ru/ru/LCoinShopProduct-ru.dat",
-                      "size":  1712,
-                      "sha256":  "bdad579ffa4a48505a55cdcf0cbadbb39161f9c59ea1476c3e2ab58f6bd935b2",
+                      "size":  1840,
+                      "sha256":  "ef75a0114446f0240760d36c018b5c48636f90e2f46320cd885aa430eaf9474e",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/ru/LCoinShopProduct-ru.dat"
                   },
                   {
@@ -7881,7 +7881,7 @@
                   {
                       "path":  "system-ru/UIDEV.ini",
                       "size":  172,
-                      "sha256":  "2b03f51000e8271b639573fc9da5a78beb1c733f72d700d67ca5373fdebb6a65",
+                      "sha256":  "68fb58ba4582a1cbc34da737fc7c1a6888679895bff68e091824ec788e275579",
                       "preserveExisting":  true,
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/UIDEV.ini"
                   },
@@ -7990,8 +7990,8 @@
                   },
                   {
                       "path":  "system-ru/WindowsInfo.ini",
-                      "size":  4614,
-                      "sha256":  "9858ac91c6c5663a515b27f3d11d39ac6a4f193b36d4ce30decad1f9d518d6dc",
+                      "size":  4612,
+                      "sha256":  "16f33f2f06d0989147892d762e4b19d76c048a6ef4a00c9c5427afaec1c042b8",
                       "preserveExisting":  true,
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/WindowsInfo.ini"
                   },
