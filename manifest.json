@@ -1,6 +1,6 @@
 {
-    "version":  "patch-2026.12.14.1300",
-    "generatedAt":  "2026-12-14T13:00:21",
+    "version":  "patch-2026.12.14.1309",
+    "generatedAt":  "2026-12-14T13:10:09",
     "root":  "files",
     "files":  [
                   {
@@ -3151,8 +3151,8 @@
                   },
                   {
                       "path":  "system-en/infinity/inf.utx",
-                      "size":  38821181,
-                      "sha256":  "4bfa742c1dde9ca891a62931f5be7c6b0ad07b3d23def6502a2661af8b4262d7",
+                      "size":  38821512,
+                      "sha256":  "098caee1a8b8182340229ead3bf5f644d4b46c9787dc2859ae7025b991088806",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-en/infinity/inf.utx"
                   },
                   {

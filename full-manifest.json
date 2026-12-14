@@ -1,5 +1,5 @@
 {
-  "version": "patch-2026.12.14.1300",
+  "version": "patch-2026.12.14.1309",
   "format": 2,
   "minimumLauncherVersion": 3,
   "files": [
@@ -26977,8 +26977,8 @@
     },
     {
       "path": "system-en/infinity/inf.utx",
-      "size": 38821181,
-      "sha256": "4bfa742c1dde9ca891a62931f5be7c6b0ad07b3d23def6502a2661af8b4262d7",
+      "size": 38821512,
+      "sha256": "098caee1a8b8182340229ead3bf5f644d4b46c9787dc2859ae7025b991088806",
       "bundle": "system-en-b-00"
     },
     {
@@ -51623,10 +51623,10 @@
     },
     {
       "id": "system-en-b-00",
-      "sha256": "985ca1e57556334f5aaf16e99303a6f8861b030380dbb8f103b4510cbfb640a3",
-      "size": 17129269,
+      "sha256": "7ac5a1f010a9eedccf4631fc6298e70982a7904050b6e0f472d79906440d8630",
+      "size": 17131850,
       "fileCount": 50,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/985ca1e57556334f5aaf16e99303a6f8861b030380dbb8f103b4510cbfb640a3-client-system-en-b-00.zip"
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/7ac5a1f010a9eedccf4631fc6298e70982a7904050b6e0f472d79906440d8630-client-system-en-b-00.zip"
     },
     {
       "id": "system-en-c-00",
