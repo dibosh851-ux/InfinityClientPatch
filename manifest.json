@@ -1,6 +1,6 @@
 {
-    "version":  "patch-2026.12.16.1034",
-    "generatedAt":  "2026-12-16T10:34:52",
+    "version":  "patch-2026.12.16.2050",
+    "generatedAt":  "2026-12-16T20:50:33",
     "root":  "files",
     "files":  [
                   {
@@ -3229,9 +3229,9 @@
                   },
                   {
                       "path":  "system-en/Interface.u",
-                      "size":  54932383,
-                      "sha256":  "a069480f32d30960d50f93cf828775328b1fded2647fea54211c6d31ac744369",
-                      "url":  "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/patch-files-2026-12/a069480f32d30960d50f93cf828775328b1fded2647fea54211c6d31ac744369-Interface.u"
+                      "size":  54942969,
+                      "sha256":  "a8e368dfeb634e3935878886b3a541fd89582c513750f6a8828aa18dbb76f7dc",
+                      "url":  "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/patch-files-2026-12/a8e368dfeb634e3935878886b3a541fd89582c513750f6a8828aa18dbb76f7dc-Interface.u"
                   },
                   {
                       "path":  "system-en/Interface.xdat",
@@ -4489,9 +4489,9 @@
                   },
                   {
                       "path":  "system-ru/Interface.u",
-                      "size":  54932383,
-                      "sha256":  "a069480f32d30960d50f93cf828775328b1fded2647fea54211c6d31ac744369",
-                      "url":  "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/patch-files-2026-12/a069480f32d30960d50f93cf828775328b1fded2647fea54211c6d31ac744369-Interface.u"
+                      "size":  54942969,
+                      "sha256":  "a8e368dfeb634e3935878886b3a541fd89582c513750f6a8828aa18dbb76f7dc",
+                      "url":  "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/patch-files-2026-12/a8e368dfeb634e3935878886b3a541fd89582c513750f6a8828aa18dbb76f7dc-Interface.u"
                   },
                   {
                       "path":  "system-ru/Interface.xdat",

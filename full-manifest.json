@@ -1,5 +1,5 @@
 {
-  "version": "patch-2026.12.16.1034",
+  "version": "patch-2026.12.16.2050",
   "format": 2,
   "minimumLauncherVersion": 3,
   "files": [
@@ -27055,8 +27055,8 @@
     },
     {
       "path": "system-en/Interface.u",
-      "size": 54932383,
-      "sha256": "a069480f32d30960d50f93cf828775328b1fded2647fea54211c6d31ac744369",
+      "size": 54942969,
+      "sha256": "a8e368dfeb634e3935878886b3a541fd89582c513750f6a8828aa18dbb76f7dc",
       "bundle": "system-en-b-00"
     },
     {
@@ -28315,8 +28315,8 @@
     },
     {
       "path": "system-ru/Interface.u",
-      "size": 54932383,
-      "sha256": "a069480f32d30960d50f93cf828775328b1fded2647fea54211c6d31ac744369",
+      "size": 54942969,
+      "sha256": "a8e368dfeb634e3935878886b3a541fd89582c513750f6a8828aa18dbb76f7dc",
       "bundle": "system-ru-5-00"
     },
     {
@@ -51623,10 +51623,10 @@
     },
     {
       "id": "system-en-b-00",
-      "sha256": "c4977a5dbe9e89fd39015a9e6ea2223887fec65825fb19f974fd8fac86582539",
-      "size": 17141498,
+      "sha256": "e0d441b23f1e7b1ed947c5a62acab274f4fbd0187db16c842ced81daf72cec98",
+      "size": 17143025,
       "fileCount": 50,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/c4977a5dbe9e89fd39015a9e6ea2223887fec65825fb19f974fd8fac86582539-client-system-en-b-00.zip"
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/e0d441b23f1e7b1ed947c5a62acab274f4fbd0187db16c842ced81daf72cec98-client-system-en-b-00.zip"
     },
     {
       "id": "system-en-c-00",
@@ -51693,10 +51693,10 @@
     },
     {
       "id": "system-ru-5-00",
-      "sha256": "b4454e170a462ca8808f8c70943eda49bcf559c3fe2aa8361684a810cfd1fbee",
-      "size": 10833563,
+      "sha256": "286187ebf32eaf879503d5d240d6e39a93aac2abbc7b9bf326a60ef684530620",
+      "size": 10835090,
       "fileCount": 50,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/b4454e170a462ca8808f8c70943eda49bcf559c3fe2aa8361684a810cfd1fbee-client-system-ru-5-00.zip"
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/286187ebf32eaf879503d5d240d6e39a93aac2abbc7b9bf326a60ef684530620-client-system-ru-5-00.zip"
     },
     {
       "id": "system-ru-6-00",
