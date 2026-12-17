@@ -1,6 +1,6 @@
 {
-    "version":  "patch-2026.12.17.0720",
-    "generatedAt":  "2026-12-17T07:21:21",
+    "version":  "patch-2026.12.17.1050",
+    "generatedAt":  "2026-12-17T10:50:55",
     "root":  "files",
     "files":  [
                   {
@@ -3229,14 +3229,14 @@
                   },
                   {
                       "path":  "system-en/Interface.u",
-                      "size":  54950670,
-                      "sha256":  "578bcdac23b8792f988bb60b979477af144b5df0684f98e6d9bfbd76ada0163c",
-                      "url":  "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/patch-files-2026-12/578bcdac23b8792f988bb60b979477af144b5df0684f98e6d9bfbd76ada0163c-Interface.u"
+                      "size":  54954454,
+                      "sha256":  "c753793f7680e7985213546b39821187f8e3bff209cdcdbb66f95c56b3578b0b",
+                      "url":  "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/patch-files-2026-12/c753793f7680e7985213546b39821187f8e3bff209cdcdbb66f95c56b3578b0b-Interface.u"
                   },
                   {
                       "path":  "system-en/Interface.xdat",
-                      "size":  7494128,
-                      "sha256":  "7f282699fc28ee3711c3912620d654df94a2327f4a5318fd506326e5b5ef7c53",
+                      "size":  7495619,
+                      "sha256":  "6ec0c9e526c6f1bae01a0c8a01f187dd9bcb9320d129b14557b3f4d9ce2e3594",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-en/Interface.xdat"
                   },
                   {
@@ -4369,7 +4369,7 @@
                   {
                       "path":  "system-ru/HardWare.ini",
                       "size":  417,
-                      "sha256":  "474608cefdf1830e774cc91d3c7764f7ceab4cb3de61585046e697c84804fb54",
+                      "sha256":  "6442d3313a3e8431a515f5ab789f0e2700625f11aa8542d813cba09f98f6351e",
                       "preserveExisting":  true,
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/HardWare.ini"
                   },
@@ -4448,7 +4448,7 @@
                   {
                       "path":  "system-ru/InfinityLobbyVitalityTrace.ini",
                       "size":  327,
-                      "sha256":  "18075a90c2682a377b1d2bfb4f6eeacb87d6cce15eeb5af28be5255bb449565c",
+                      "sha256":  "0cc8ed35657e100930ddcb9b60560ce8d552aa03bc5f5909c15db5c4b628ae91",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/InfinityLobbyVitalityTrace.ini"
                   },
                   {
@@ -4489,14 +4489,14 @@
                   },
                   {
                       "path":  "system-ru/Interface.u",
-                      "size":  54950670,
-                      "sha256":  "578bcdac23b8792f988bb60b979477af144b5df0684f98e6d9bfbd76ada0163c",
-                      "url":  "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/patch-files-2026-12/578bcdac23b8792f988bb60b979477af144b5df0684f98e6d9bfbd76ada0163c-Interface.u"
+                      "size":  54954454,
+                      "sha256":  "c753793f7680e7985213546b39821187f8e3bff209cdcdbb66f95c56b3578b0b",
+                      "url":  "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/patch-files-2026-12/c753793f7680e7985213546b39821187f8e3bff209cdcdbb66f95c56b3578b0b-Interface.u"
                   },
                   {
                       "path":  "system-ru/Interface.xdat",
-                      "size":  7494128,
-                      "sha256":  "7f282699fc28ee3711c3912620d654df94a2327f4a5318fd506326e5b5ef7c53",
+                      "size":  7495619,
+                      "sha256":  "6ec0c9e526c6f1bae01a0c8a01f187dd9bcb9320d129b14557b3f4d9ce2e3594",
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/Interface.xdat"
                   },
                   {
@@ -7881,7 +7881,7 @@
                   {
                       "path":  "system-ru/UIDEV.ini",
                       "size":  172,
-                      "sha256":  "18c039074b9dbe30d401256b4a6a9e9a1e22ce6ff98baa09425e39f987776422",
+                      "sha256":  "49661ee3ee7c36582cd1889c82390b70b234d4a4a25876c4b9d3c2ade547df11",
                       "preserveExisting":  true,
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/UIDEV.ini"
                   },
@@ -7991,7 +7991,7 @@
                   {
                       "path":  "system-ru/WindowsInfo.ini",
                       "size":  4617,
-                      "sha256":  "19d9e7444d274962405bb314e548d34f1b86cf7fc0406c502d9f41906f1eef08",
+                      "sha256":  "3370021d1672d8756b5274c13d03bdcb1a948330eb2acc6371a25c44f575f956",
                       "preserveExisting":  true,
                       "url":  "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/WindowsInfo.ini"
                   },
