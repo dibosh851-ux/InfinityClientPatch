@@ -1,5 +1,5 @@
 {
-  "version": "patch-2026.12.25.1148",
+  "version": "patch-2026.12.27.1618",
   "format": 2,
   "minimumLauncherVersion": 3,
   "files": [
@@ -26407,7 +26407,7 @@
     {
       "path": "system-en/e/SkillName-e.dat",
       "size": 1932592,
-      "sha256": "799a98e20db574d165a38183aac94680bbf006d66144807d8f1f950e52c28482",
+      "sha256": "555ddad7e5573f5b3d82d5e23af37e9e7beaffc59041b16bfcddc0409231d932",
       "bundle": "system-en-6-00"
     },
     {
@@ -27061,14 +27061,14 @@
     },
     {
       "path": "system-en/Interface.u",
-      "size": 54961833,
-      "sha256": "131deceac0a852ad41fb05aecd4dc829e824be1bc156ac693dc7688804b689fa",
+      "size": 55009149,
+      "sha256": "985532c03ab35e1e1125371f255781ace81cb2d0462aa5e4b290429eb958798f",
       "bundle": "system-en-b-00"
     },
     {
       "path": "system-en/Interface.xdat",
-      "size": 7496412,
-      "sha256": "012c8b75cb253f30eb26c8de9a4d0079a7afa0f8399383e823b923661736f848",
+      "size": 7499860,
+      "sha256": "810247a815f807ba3da2bc1094a59e8431b643a071159bc655777420dbb53720",
       "bundle": "system-en-6-00"
     },
     {
@@ -28201,7 +28201,7 @@
     {
       "path": "system-ru/HardWare.ini",
       "size": 417,
-      "sha256": "182712f409b18b2d40bd8a44997b94a6fd1343450b0ae5da8ff289e838e36ac3",
+      "sha256": "2de8f2d48b39f1427109c077b88f9250d6837f175a7ec00517ff06a778cb79a4",
       "preserveExisting": true,
       "bundle": "system-ru-d-00"
     },
@@ -28279,8 +28279,8 @@
     },
     {
       "path": "system-ru/InfinityLobbyVitalityTrace.ini",
-      "size": 327,
-      "sha256": "226634286e814463b6f128cdd849737b85b6418447b4a305c7b0cfde26a8eecd",
+      "size": 323,
+      "sha256": "26be13c4cb5320375963dcda21e754d0263028167386edffa8f8a9b353c6efa0",
       "bundle": "system-ru-a-00"
     },
     {
@@ -28321,14 +28321,14 @@
     },
     {
       "path": "system-ru/Interface.u",
-      "size": 54961833,
-      "sha256": "131deceac0a852ad41fb05aecd4dc829e824be1bc156ac693dc7688804b689fa",
+      "size": 55009149,
+      "sha256": "985532c03ab35e1e1125371f255781ace81cb2d0462aa5e4b290429eb958798f",
       "bundle": "system-ru-5-00"
     },
     {
       "path": "system-ru/Interface.xdat",
-      "size": 7496412,
-      "sha256": "012c8b75cb253f30eb26c8de9a4d0079a7afa0f8399383e823b923661736f848",
+      "size": 7499860,
+      "sha256": "810247a815f807ba3da2bc1094a59e8431b643a071159bc655777420dbb53720",
       "bundle": "system-ru-3-00"
     },
     {
@@ -28790,7 +28790,7 @@
     {
       "path": "system-ru/Option.ini",
       "size": 3180,
-      "sha256": "7de1f78031892c8a54a1df4dc1563f949be28c3d97f69c66b252de6fec72b388",
+      "sha256": "90b425d12192a351ef9a986492dcb07d403d4196a8ed41fdbe06db914fe5ef1f",
       "preserveExisting": true,
       "bundle": "system-ru-c-00"
     },
@@ -31125,7 +31125,7 @@
     {
       "path": "system-ru/ru/SkillName-ru.dat",
       "size": 2340144,
-      "sha256": "0f1075b8953ba1368bbf351534fff0b26c9988ff541546a0981aea2cc4148446",
+      "sha256": "ac42f6e81a76c109c2eaf7375d05ed85971a2f112f90ed92710c4fcb9d8a847e",
       "bundle": "system-ru-c-00"
     },
     {
@@ -31561,6 +31561,13 @@
       "bundle": "system-ru-8-00"
     },
     {
+      "path": "system-ru/Running.ini",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preserveExisting": true,
+      "bundle": "system-ru-7-00"
+    },
+    {
       "path": "system-ru/SmallFont-cn.gly",
       "size": 1048060,
       "sha256": "cd80fb622e2182ac957d18af896d640ba7d69e5102a5104cd76e92499f231225",
@@ -31713,7 +31720,7 @@
     {
       "path": "system-ru/UIDEV.ini",
       "size": 172,
-      "sha256": "dbeb569354fb82513a4bbc1a3d4d2f9cc28f8ed278f8cf2efe5e7da758fdeae7",
+      "sha256": "2bbb69797ce74ba26988751e5cae833cda5f077ec9fb4ce965941a9fd97d490a",
       "preserveExisting": true,
       "bundle": "system-ru-2-00"
     },
@@ -31822,8 +31829,8 @@
     },
     {
       "path": "system-ru/WindowsInfo.ini",
-      "size": 4612,
-      "sha256": "adb5a7c37ce0268e8d850dc5117c319c293f8a66e38699eec4c46f5ea9521c55",
+      "size": 4680,
+      "sha256": "6171d9c1012063a77147bce1c6e4401a7e40104d419eddfeb0965deaebac87cb",
       "preserveExisting": true,
       "bundle": "system-ru-c-00"
     },
@@ -51594,10 +51601,10 @@
     },
     {
       "id": "system-en-6-00",
-      "sha256": "3446695cff1ad2a13c3d4089ad984b2348fa408c53d506d41ca804ea086fb26e",
-      "size": 14168381,
+      "sha256": "7f4d67ee88274189ba06dfda9ba3e67b250fe3cedb8e7ff3725172acac7fa65b",
+      "size": 14168829,
       "fileCount": 46,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/3446695cff1ad2a13c3d4089ad984b2348fa408c53d506d41ca804ea086fb26e-client-system-en-6-00.zip"
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/7f4d67ee88274189ba06dfda9ba3e67b250fe3cedb8e7ff3725172acac7fa65b-client-system-en-6-00.zip"
     },
     {
       "id": "system-en-7-00",
@@ -51629,10 +51636,10 @@
     },
     {
       "id": "system-en-b-00",
-      "sha256": "2077584c94b692b27b932421a38651492ea963dfee874de1836d6785678cf415",
-      "size": 17151380,
+      "sha256": "3defe11f9aa3013381288f5d111bc445ef512abd918cb5136b210f76da7d3f0f",
+      "size": 17160969,
       "fileCount": 50,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/2077584c94b692b27b932421a38651492ea963dfee874de1836d6785678cf415-client-system-en-b-00.zip"
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/3defe11f9aa3013381288f5d111bc445ef512abd918cb5136b210f76da7d3f0f-client-system-en-b-00.zip"
     },
     {
       "id": "system-en-c-00",
@@ -51678,17 +51685,17 @@
     },
     {
       "id": "system-ru-2-00",
-      "sha256": "3dcb0988e39b0f10212c46ed12efe033b5de45f0938fc778475faf4f76b55102",
-      "size": 2442948,
+      "sha256": "b97de42ccff6b2b16e5fc841fbc0bba23eba43c6d9c48a3709599288ab4e430d",
+      "size": 2442947,
       "fileCount": 47,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/3dcb0988e39b0f10212c46ed12efe033b5de45f0938fc778475faf4f76b55102-client-system-ru-2-00.zip"
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/b97de42ccff6b2b16e5fc841fbc0bba23eba43c6d9c48a3709599288ab4e430d-client-system-ru-2-00.zip"
     },
     {
       "id": "system-ru-3-00",
-      "sha256": "6cabb77232fa62ec33d2ddbdfa99608419bb61d9af34e64540d45a97d4deea24",
-      "size": 11265878,
+      "sha256": "89c2b0c268f9ba1e8d723ad4d0fbd0f4c3095ce5b8b6adf6194036e2a6755c33",
+      "size": 11266325,
       "fileCount": 47,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/6cabb77232fa62ec33d2ddbdfa99608419bb61d9af34e64540d45a97d4deea24-client-system-ru-3-00.zip"
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/89c2b0c268f9ba1e8d723ad4d0fbd0f4c3095ce5b8b6adf6194036e2a6755c33-client-system-ru-3-00.zip"
     },
     {
       "id": "system-ru-4-00",
@@ -51699,10 +51706,10 @@
     },
     {
       "id": "system-ru-5-00",
-      "sha256": "012792eb08beb0d44c0ad0ee2b4da0600a76a450145e716ea7626209de3c1e4c",
-      "size": 10846261,
+      "sha256": "7d0ad073568c7b79f43c6d9cce7039a211f0bb783d5b5c5d18ea2095b430f3cc",
+      "size": 10855850,
       "fileCount": 50,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/012792eb08beb0d44c0ad0ee2b4da0600a76a450145e716ea7626209de3c1e4c-client-system-ru-5-00.zip"
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/7d0ad073568c7b79f43c6d9cce7039a211f0bb783d5b5c5d18ea2095b430f3cc-client-system-ru-5-00.zip"
     },
     {
       "id": "system-ru-6-00",
@@ -51713,10 +51720,10 @@
     },
     {
       "id": "system-ru-7-00",
-      "sha256": "5343a0983cf44cae63976d18fa9cceed022ceb7957bd709860bf6c583cc58654",
-      "size": 12573261,
-      "fileCount": 36,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/5343a0983cf44cae63976d18fa9cceed022ceb7957bd709860bf6c583cc58654-client-system-ru-7-00.zip"
+      "sha256": "54ecfc3c4c701cc0928d2a67bec43d8c02020497dbddb61c1a24a04ac66b1752",
+      "size": 12573381,
+      "fileCount": 37,
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/54ecfc3c4c701cc0928d2a67bec43d8c02020497dbddb61c1a24a04ac66b1752-client-system-ru-7-00.zip"
     },
     {
       "id": "system-ru-8-00",
@@ -51734,10 +51741,10 @@
     },
     {
       "id": "system-ru-a-00",
-      "sha256": "a6eb04529fa74738e42cb0bd27030250328e25d07076134fed94969a72e55622",
-      "size": 18599110,
+      "sha256": "31b081f9ca65254a0da1dd48dba3784b0b86d5d65da8439654fe7c01c7e46c95",
+      "size": 18599121,
       "fileCount": 45,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/a6eb04529fa74738e42cb0bd27030250328e25d07076134fed94969a72e55622-client-system-ru-a-00.zip"
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/31b081f9ca65254a0da1dd48dba3784b0b86d5d65da8439654fe7c01c7e46c95-client-system-ru-a-00.zip"
     },
     {
       "id": "system-ru-b-00",
@@ -51748,17 +51755,17 @@
     },
     {
       "id": "system-ru-c-00",
-      "sha256": "364d32098116f32e9e197ad6ddfaf37f3613ef7bc3570efbcc21328655f32ad5",
-      "size": 13575880,
+      "sha256": "8d2776736e63e36172e7561aea58da649ee4cb6a3ed07b1701c6898bf5f9c4af",
+      "size": 13575907,
       "fileCount": 40,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/364d32098116f32e9e197ad6ddfaf37f3613ef7bc3570efbcc21328655f32ad5-client-system-ru-c-00.zip"
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/8d2776736e63e36172e7561aea58da649ee4cb6a3ed07b1701c6898bf5f9c4af-client-system-ru-c-00.zip"
     },
     {
       "id": "system-ru-d-00",
-      "sha256": "db51ffd04a5e84be1ef894e5fe5366aa3489dca022661fcb1ef538d07d841d5b",
+      "sha256": "87fb48a1252f753f17ffb66dddf869f7ac93a9d6b0316fb4a7212533ef641739",
       "size": 12526126,
       "fileCount": 37,
-      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/db51ffd04a5e84be1ef894e5fe5366aa3489dca022661fcb1ef538d07d841d5b-client-system-ru-d-00.zip"
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/full-client-2026-12/87fb48a1252f753f17ffb66dddf869f7ac93a9d6b0316fb4a7212533ef641739-client-system-ru-d-00.zip"
     },
     {
       "id": "system-ru-e-00",
