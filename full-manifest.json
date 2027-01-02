@@ -1,5 +1,5 @@
 {
-  "version": "patch-2026.12.31.0218",
+  "version": "patch-2027.01.02.1540",
   "format": 2,
   "minimumLauncherVersion": 3,
   "files": [
@@ -27061,15 +27061,15 @@
     },
     {
       "path": "system-en/Interface.u",
-      "size": 54673938,
-      "sha256": "60f4bcd7133f2315c2699c092dc177eb8195b96d3ff6b358b8048731eab48d45",
-      "bundle": "system-en-b-00"
+      "size": 54674782,
+      "sha256": "c1b6c2ecd77eca6e5b48b72764544462595e389ed047f750626fe53980530a66",
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/patch-files-2027-01/c1b6c2ecd77eca6e5b48b72764544462595e389ed047f750626fe53980530a66-Interface.u"
     },
     {
       "path": "system-en/Interface.xdat",
-      "size": 7511668,
-      "sha256": "190dbe979e25da8544de940f16f7300108bdbf04c71057476a8b5f3e4474f8ca",
-      "bundle": "system-en-6-00"
+      "size": 7511130,
+      "sha256": "f40591fdbc46192bd9a77838fa236832b7d4e14b07df15997e994f59fb28ca33",
+      "url": "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-en/Interface.xdat"
     },
     {
       "path": "system-en/InterfaceClassic.u",
@@ -28201,9 +28201,9 @@
     {
       "path": "system-ru/HardWare.ini",
       "size": 417,
-      "sha256": "2ad205fa3f727564e27c7e3114c1bb925908eea631b72e3ba5868a66a15d6ce5",
+      "sha256": "8a824f0772c1a0f38e47ebd5aeb678929d7cdc715a425812b54045d58faaf086",
       "preserveExisting": true,
-      "bundle": "system-ru-d-00"
+      "url": "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/HardWare.ini"
     },
     {
       "path": "system-ru/icudt.dll",
@@ -28279,15 +28279,15 @@
     },
     {
       "path": "system-ru/InfinityLobbyVitalityTrace.ini",
-      "size": 327,
-      "sha256": "226634286e814463b6f128cdd849737b85b6418447b4a305c7b0cfde26a8eecd",
-      "bundle": "system-ru-a-00"
+      "size": 326,
+      "sha256": "7a498791405ccfa88a98d01ed95f209cd26ca1eabac068d5cd01448a6ff7d004",
+      "url": "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/InfinityLobbyVitalityTrace.ini"
     },
     {
       "path": "system-ru/InfinityMagicLampTrace.ini",
-      "size": 32,
-      "sha256": "4c9cfb72f1ee7ffd4f1723dd3e037ddc7701eaa7d2fd54de9e418350e39ac4bf",
-      "bundle": "system-ru-1-00"
+      "size": 34,
+      "sha256": "7d2d4e795792ddb2d52759c351586342245010eaabfd1ed998080bb9143cb8ba",
+      "url": "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/InfinityMagicLampTrace.ini"
     },
     {
       "path": "system-ru/InfinityRaidBarrierTrace.ini",
@@ -28321,15 +28321,15 @@
     },
     {
       "path": "system-ru/Interface.u",
-      "size": 54673938,
-      "sha256": "60f4bcd7133f2315c2699c092dc177eb8195b96d3ff6b358b8048731eab48d45",
-      "bundle": "system-ru-5-00"
+      "size": 54674782,
+      "sha256": "c1b6c2ecd77eca6e5b48b72764544462595e389ed047f750626fe53980530a66",
+      "url": "https://github.com/dibosh851-ux/InfinityClientPatch/releases/download/patch-files-2027-01/c1b6c2ecd77eca6e5b48b72764544462595e389ed047f750626fe53980530a66-Interface.u"
     },
     {
       "path": "system-ru/Interface.xdat",
-      "size": 7511668,
-      "sha256": "190dbe979e25da8544de940f16f7300108bdbf04c71057476a8b5f3e4474f8ca",
-      "bundle": "system-ru-3-00"
+      "size": 7511130,
+      "sha256": "f40591fdbc46192bd9a77838fa236832b7d4e14b07df15997e994f59fb28ca33",
+      "url": "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/Interface.xdat"
     },
     {
       "path": "system-ru/InterfaceClassic.u",
@@ -28375,9 +28375,9 @@
     },
     {
       "path": "system-ru/L2CompiledShader.bin",
-      "size": 65043,
-      "sha256": "9f26fb1dba893ea1534fba7807470a7ac8e1995fa065bfedcd7f82afbebfa92f",
-      "bundle": "system-ru-9-00"
+      "size": 66245,
+      "sha256": "46870cdc436bd2be0c21691d20a84f10cfeecb47e94fa06413f6bb5c1760715f",
+      "url": "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/L2CompiledShader.bin"
     },
     {
       "path": "system-ru/L2CrashSender.exe",
@@ -28790,9 +28790,9 @@
     {
       "path": "system-ru/Option.ini",
       "size": 3181,
-      "sha256": "e4afcb455070077091178a708cffcc65f99dcd80a5c52b2d3170af4fb2bf11e2",
+      "sha256": "01fa5fde21c5fd6994e62ccb8f6663eb9b3c2259f166973214254ba83133303c",
       "preserveExisting": true,
-      "bundle": "system-ru-c-00"
+      "url": "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/Option.ini"
     },
     {
       "path": "system-ru/plugins/NPSWF32_16_0_0_257.dll",
@@ -31712,10 +31712,10 @@
     },
     {
       "path": "system-ru/UIDEV.ini",
-      "size": 170,
-      "sha256": "53e33c31ad2df99e3075be803ed5d1473f324385a7b6e8bf2d0bf7affbcb64ac",
+      "size": 171,
+      "sha256": "53a582612e8f79dbdced2fa763649451fa9af2efff37ee78fdbc0ad46f30bf52",
       "preserveExisting": true,
-      "bundle": "system-ru-2-00"
+      "url": "https://raw.githubusercontent.com/dibosh851-ux/InfinityClientPatch/main/files/system-ru/UIDEV.ini"
     },
     {
       "path": "system-ru/UIStats.int",
